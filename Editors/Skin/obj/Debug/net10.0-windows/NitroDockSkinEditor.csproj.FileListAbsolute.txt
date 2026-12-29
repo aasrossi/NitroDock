@@ -1,0 +1,53 @@
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\NitroDock.deps.json
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\NitroDock.runtimeconfig.json
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\NitroDock.runtimeconfig.dev.json
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Icons\Clock.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Icons\Control Panel.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Icons\Folder.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Icons\My Computer.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Icons\My Documents.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Icons\Notepad.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Icons\Options.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Icons\Recycle Bin (full).png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Icons\Recycle Bin.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Skins\AstroGlass\background.ini
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Skins\AstroGlass\bg.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Skins\AstroGlass\sep.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Skins\AstroGlass\separator.ini
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Skins\VistaBlack\background.ini
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Skins\VistaBlack\bg.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Skins\VistaBlack\sep.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Skins\VistaBlack\separator.ini
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Skins\VistaBlack\Thumbs.db
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Skins\Vista\Background.ini
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Skins\Vista\Separator.ini
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Skins\Vista\Separator.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\Skins\Vista\Vista.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\NitroDock.exe
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\NitroDockSkinEditor.exe
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\NitroDockSkinEditor.deps.json
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\NitroDockSkinEditor.runtimeconfig.json
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\NitroDockSkinEditor.runtimeconfig.dev.json
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\NitroDockSkinEditor.dll
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\NitroDockSkinEditor.pdb
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\SkiaSharp.dll
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\runtimes\osx\native\libSkiaSharp.dylib
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\runtimes\win-arm64\native\libSkiaSharp.dll
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\runtimes\win-x64\native\libSkiaSharp.dll
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\runtimes\win-x86\native\libSkiaSharp.dll
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\NitroDock.dll
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\NitroDock.pdb
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\obj\Debug\net10.0-windows\NitroDockSkinEditor.csproj.AssemblyReference.cache
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\obj\Debug\net10.0-windows\NitroDockSkinEditor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\obj\Debug\net10.0-windows\NitroDockSkinEditor.AssemblyInfoInputs.cache
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\obj\Debug\net10.0-windows\NitroDockSkinEditor.AssemblyInfo.cs
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\obj\Debug\net10.0-windows\NitroDockSkinEditor.csproj.CoreCompileInputs.cache
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\obj\Debug\net10.0-windows\NitroDoc.50A73EEA.Up2Date
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\obj\Debug\net10.0-windows\NitroDockSkinEditor.dll
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\obj\Debug\net10.0-windows\refint\NitroDockSkinEditor.dll
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\obj\Debug\net10.0-windows\NitroDockSkinEditor.pdb
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\obj\Debug\net10.0-windows\NitroDockSkinEditor.genruntimeconfig.cache
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\obj\Debug\net10.0-windows\ref\NitroDockSkinEditor.dll
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\obj\Debug\net10.0-windows\NitroDockSkinEditor.MainForm.resources
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\obj\Debug\net10.0-windows\NitroDockSkinEditor.csproj.GenerateResource.cache
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Debug\net10.0-windows\res\ndlogo\nitrodock_icon.ico

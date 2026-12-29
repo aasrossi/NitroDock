@@ -1,0 +1,38 @@
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\NitroDock.exe
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\NitroDockSkinEditor.exe
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\NitroDock.deps.json
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\NitroDock.runtimeconfig.json
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\res\ndlogo\nitrodock_icon.ico
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Icons\Clock.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Icons\Control Panel.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Icons\Folder.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Icons\My Computer.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Icons\My Documents.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Icons\Notepad.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Icons\Options.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Icons\Recycle Bin (full).png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Icons\Recycle Bin.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Skins\AstroGlass\background.ini
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Skins\AstroGlass\bg.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Skins\AstroGlass\sep.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Skins\AstroGlass\separator.ini
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Skins\VistaBlack\background.ini
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Skins\VistaBlack\bg.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Skins\VistaBlack\sep.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Skins\VistaBlack\separator.ini
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Skins\VistaBlack\Thumbs.db
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Skins\Vista\Background.ini
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Skins\Vista\Separator.ini
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Skins\Vista\Separator.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\Skins\Vista\Vista.png
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\NitroDockSkinEditor.dll
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\NitroDockSkinEditor.deps.json
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\NitroDockSkinEditor.runtimeconfig.json
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\NitroDockSkinEditor.pdb
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\SkiaSharp.dll
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\runtimes\osx\native\libSkiaSharp.dylib
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\runtimes\win-arm64\native\libSkiaSharp.dll
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\runtimes\win-x64\native\libSkiaSharp.dll
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\runtimes\win-x86\native\libSkiaSharp.dll
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\NitroDock.dll
+C:\Users\aasro\Desktop\NitroDock\NitroDock\NitroDock\Editors\Skin\bin\Publish\NitroDock.pdb

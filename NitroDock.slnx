@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Editors/Icon/NitroDockIconEditor.csproj" />
+  <Project Path="Editors/Skin/NitroDockSkinEditor.csproj" />
+  <Project Path="NitroDock.csproj" />
+</Solution>
