@@ -3,7 +3,7 @@
 
 ---
 
-This Windows Dock is a clean, fast launcher bar for your favorite apps, folders, files, drives, system folders, and Recycle Bin!
+This Windows Dock is a clean, fast launcher bar for your favorite apps, folders, files, drives, system folders, and Recycle Bin! I created it to fill a need I had since the original dock I was using has depreciated.
 
 ## Historical Tidbit
 
